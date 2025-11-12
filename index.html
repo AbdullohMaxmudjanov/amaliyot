@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    div {
+        border-color: brown;
+        color: blue;
+        background-color: burlywood;
+    }
+
+    label {
+        color: aqua;
+        background-color: burlywood;
+    }
+
+    placeholder {
+        color: blueviolet;
+        background-color: red;
+    }
+
+    p {
+        color: blue;
+        background-color: burlywood;
+    }
+
+    radio {
+        color: aqua;
+        background-color: blueviolet;
+    }
+    </style>
+</head>
+<body>
+    <div>
+    <label for="nom">Ism:</label>
+    <input type="text" id="nom" placeholder="ism kiriting"><br><br>
+    </div>
+
+    <div>
+    <label for="email">email:</label>
+    <input type="email" id="email" placeholder="email kiriting"><br><br>
+    </div>
+
+    <div>
+    <label for="pasword">pasword:</label>
+    <input type="text" id="pasword" placeholder="parolingizni kiriting"><br><br>    
+    <p>Qayerda o`qiysiz:</p>
+
+    <label for="Makt">Maktab</label>
+    <input type="radio" id="Makt" name="study" value="Maktab">
+
+     <label for="Univers">IUniverstit</label>
+    <input type="radio" id="Univers" name="study" value="Universtit">
+
+    <label for="Alg">Algoritim</label>
+    <input type="radio" id="Alg" name="study" value="Algoritim">
+    </div>
+    <div>
+        <label for="message">Message</label>
+        <textarea name="izox" id="message" placeholder="izox-qoldiring" ></textarea><br><br>
+    <button>submit</button>
+    </div>
+</body>
+</html>

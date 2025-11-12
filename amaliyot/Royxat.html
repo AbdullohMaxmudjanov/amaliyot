@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Royxatdan otish</title>
+</head>
+<body>
+    <h1>Royxatdan otish</h1>
+    <form action="/submit" method="post" enctype="multipart/form-data">
+        <label for="ism">Ism:</label><br>
+        <input type="text" id="ism" name="ism"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="parol">Parol:</label><br>
+        <input type="password" id="parol" name="parol"><br><br>
+
+        <label>Jins:</label><br>
+        <input type="radio" id="erkak" name="jins" value="erkak">
+        <label for="erkak">Erkak</label><br>
+        <input type="radio" id="ayol" name="jins" value="ayol">
+        <label for="ayol">Ayol</label><br><br>
+
+        <label for="dasturlash">Dasturlash tili:</label><br>
+        <select id="dasturlash" name="dasturlash">
+            <option value="python">Python</option>
+            <option value="java">Java</option>
+            <option value="javascript">JavaScript</option>
+            <option value="csharp">C#</option>
+        </select><br><br>
+
+        <label>Hobbi:</label><br>
+        <input type="checkbox" id="kitob" name="hobbi" value="Kitob o`qish">
+        <label for="kitob">Kitob o`qish</label><br>
+        <input type="checkbox" id="kod" name="hobbi" value="Kod yozish">
+        <label for="kod">Kod yozish</label><br><br>
+
+        <label for="izoh">Izoh:</label><br>
+        <textarea id="izoh" name="izoh" rows="4" cols="30"></textarea><br><br>
+
+        <label for="rasm">Rasm yuklash:</label><br>
+        <input type="file" id="rasm" name="rasm"><br><br>
+
+        <input type="submit" value="Yuborish">
+    </form>
+</body>
+</html>
